@@ -4,269 +4,356 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Elucenildo Lucas — ADS, TI &amp; Design Digital</title>
-  <meta name="description" content="Portfólio de Elucenildo Lucas — Estudante de Análise e Desenvolvimento de Sistemas (UNINASSAU), experiência prática em TI, Hardware, Servidores e Design Digital." />
+  <meta name="description" content="Portfólio de Elucenildo Lucas — Graduação em Análise e Desenvolvimento de Sistemas (UNINASSAU), experiência prática em TI, Infraestrutura, Hardware e Design Digital." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="top-bar-accent" aria-hidden="true"></div>
 
-  <!-- Navegação -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#inicio" class="brand">
-        <span class="brand-dots" aria-hidden="true">
-          <span class="dot d1"></span>
-          <span class="dot d2"></span>
-          <span class="dot d3"></span>
-        </span>
-        <span class="brand-name">elucenildo<span class="accent">.lucas</span></span>
-      </a>
-      <nav class="nav-links" aria-label="Navegação principal">
+  <!-- HERO FRAME (inspiração editorial dark + brilho âmbar/laranja no topo esquerdo) -->
+  <section id="inicio" class="hero-stage">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-glow-soft" aria-hidden="true"></div>
+
+    <!-- Navegação dividida em 3 colunas (estilo estúdio) -->
+    <header class="navbar">
+      <nav class="nav-group nav-left" aria-label="Navegação esquerda">
+        <a href="#inicio">Início</a>
         <a href="#sobre">Sobre</a>
         <a href="#experiencia">Experiência</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#contato" class="btn-nav">Contato</a>
       </nav>
-    </div>
-  </header>
 
-  <main id="inicio">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            Disponível para Estágio em TI · Remoto &amp; Híbrido (PE / PB)
-          </div>
-          <h1>
-            Tecnologia, Infraestrutura<br />
-            &amp; <span class="gradient-text">Design Digital.</span>
-          </h1>
-          <p class="hero-desc">
-            Estudante de <strong>Análise e Desenvolvimento de Sistemas (UNINASSAU)</strong> e
-            <strong>Técnico em Design Gráfico (ETE)</strong>. Uno experiência prática em hardware,
-            servidores e suporte técnico ao olhar visual de interfaces digitais e inglês avançado.
-          </p>
-          <div class="hero-actions">
-            <a class="btn-primary" href="https://www.linkedin.com/in/elucenildo-lucasc/" target="_blank" rel="noopener noreferrer">
-              Ver LinkedIn
-            </a>
-            <a class="btn-secondary" href="https://github.com/lucanxx" target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-            <a class="btn-secondary" href="https://www.behance.net/lucascosta135" target="_blank" rel="noopener noreferrer">
-              Portfólio Behance
-            </a>
-          </div>
-        </div>
+      <a href="#inicio" class="nav-brand">
+        <span>ELUCENILDO</span>
+        <span>LUCAS</span>
+      </a>
 
-        <!-- Card estilo código alinhado à identidade do LinkedIn -->
-        <aside class="code-card" aria-label="Resumo em formato JSON">
-          <div class="code-card-head">
-            <div class="brand-dots" aria-hidden="true">
-              <span class="dot d1"></span>
-              <span class="dot d2"></span>
-              <span class="dot d3"></span>
-            </div>
-            <span class="code-filename">profile.config.json</span>
-          </div>
-          <pre class="code-body"><code><span class="m">{</span>
-  <span class="k">"nome"</span>: <span class="s">"Elucenildo Lucas"</span>,
-  <span class="k">"graduacao"</span>: <span class="s">"ADS · UNINASSAU (2026–2028)"</span>,
-  <span class="k">"tecnico"</span>: <span class="s">"Design Gráfico · ETE (2025)"</span>,
-  <span class="k">"areas"</span>: [<span class="s">"Suporte/Infra"</span>, <span class="s">"Front-end/UI"</span>, <span class="s">"QA"</span>],
-  <span class="k">"idiomas"</span>: [<span class="s">"PT-BR"</span>, <span class="s">"EN Avançado"</span>, <span class="s">"ES Básico"</span>],
-  <span class="k">"local"</span>: <span class="g">"Goiana-PE · Remoto / PE / PB"</span>
-<span class="m">}</span></code></pre>
-        </aside>
-      </div>
-    </section>
+      <nav class="nav-group nav-right" aria-label="Navegação direita">
+        <a href="#habilidades">Competências</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
 
-    <!-- Sobre + Formação -->
-    <section id="sobre" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">01 // PERFIL &amp; FORMAÇÃO</span>
-          <h2>Base prática em TI com visão visual</h2>
-        </div>
+    <!-- Conteúdo principal do Hero -->
+    <div class="hero-inner">
+      <!-- Coluna esquerda: Headline + CTAs em pílula -->
+      <div class="hero-left">
+        <p class="hero-kicker">Análise e Desenvolvimento de Sistemas · TI</p>
+        <h1 class="hero-title">
+          Base técnica.<br />
+          Sistemas reais.<br />
+          Visão visual.
+        </h1>
+        <p class="hero-sub">
+          Experiência prática em hardware, servidores e suporte técnico unida à graduação em ADS e formação técnica em design digital.
+        </p>
 
-        <div class="two-col">
-          <article class="card">
-            <h3>Sobre minha trajetória</h3>
-            <p>
-              Construí experiência prática atuando diretamente com manutenção preventiva e corretiva de
-              computadores, diagnóstico de hardware, administração de servidores e configuração de sistemas
-              de monitoramento e CFTV (Intelbras).
-            </p>
-            <p>
-              Em paralelo, atuei como Designer Gráfico em projetos para clientes nacionais e internacionais,
-              desenvolvendo sensibilidade para interfaces (UI), organização de fluxos e comunicação clara
-              em português e inglês.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>Formação Acadêmica</h3>
-            <div class="edu-list">
-              <div class="edu-item">
-                <div class="edu-top">
-                  <strong>Graduação em ADS (Ensino Superior)</strong>
-                  <span class="tag">2026 – 2028</span>
-                </div>
-                <p class="muted">Análise e Desenvolvimento de Sistemas · UNINASSAU (EAD)</p>
-                <p class="small">Disponibilidade integral em horário comercial. Foco em Engenharia de Requisitos, POO/Java, Web (HTML/CSS), Redes e SQL.</p>
-              </div>
-              <div class="edu-item">
-                <div class="edu-top">
-                  <strong>Curso Técnico em Design Gráfico</strong>
-                  <span class="tag">2022 – 2025</span>
-                </div>
-                <p class="muted">ETE Prof. Antônio Carlos Gomes da Costa · Concluído</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experiência -->
-    <section id="experiencia" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">02 // EXPERIÊNCIA &amp; VOLUNTARIADO</span>
-          <h2>Vivência real em suporte, hardware e projetos digitais</h2>
-        </div>
-
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-meta">
-              <span class="tag tag-cyan">TI &amp; Infra</span>
-              <span class="date">2022 – Atual</span>
-            </div>
-            <h3>BBTEC – Tecnologia e Segurança Eletrônica</h3>
-            <p class="role">Fundador / Responsável Técnico · Goiana – PE</p>
-            <p>Administração e manutenção de servidores, suporte técnico e gerenciamento de sistemas de monitoramento e CFTV Intelbras.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="tag tag-cyan">Hardware</span>
-              <span class="date">2022 – 2025</span>
-            </div>
-            <h3>Daniel Queiroz Info</h3>
-            <p class="role">Técnico de Manutenção · Goiana – PE</p>
-            <p>Diagnóstico de falhas, manutenção preventiva/corretiva de computadores e eletrônicos, instalação e configuração de sistemas.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="tag tag-indigo">Design Global</span>
-              <span class="date">2022 – 2026</span>
-            </div>
-            <h3>Athena Marketing · Virtue Academy · Epic Parties</h3>
-            <p class="role">Designer Gráfico / Social Media · Remoto</p>
-            <p>Criação de peças digitais, identidades e campanhas para projetos nacionais e internacionais em colaboração remota.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="tag tag-emerald">Voluntariado PT/EN</span>
-              <span class="date">2020 – 2022</span>
-            </div>
-            <h3>Moonton (Comunidade Mobile Legends)</h3>
-            <p class="role">Moderador e Suporte à Comunidade · Remoto</p>
-            <p>Suporte a usuários, coleta de feedbacks e produção de relatórios em português e inglês, além de apoio no onboarding de novos moderadores.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Habilidades & Repositórios -->
-    <section id="habilidades" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">03 // STACK &amp; REPOSITÓRIOS</span>
-          <h2>Ferramentas e estudos em andamento</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="card">
-            <h3>TI &amp; Infraestrutura</h3>
-            <div class="pill-group">
-              <span class="pill">Suporte Técnico</span>
-              <span class="pill">Hardware</span>
-              <span class="pill">Servidores</span>
-              <span class="pill">Redes &amp; CFTV</span>
-              <span class="pill">Intelbras</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>ADS &amp; Desenvolvimento</h3>
-            <div class="pill-group">
-              <span class="pill">HTML5</span>
-              <span class="pill">CSS3</span>
-              <span class="pill">SQL / Banco de Dados</span>
-              <span class="pill">Java (Básico)</span>
-              <span class="pill">Lógica</span>
-              <span class="pill">Requisitos</span>
-              <span class="pill">Git &amp; GitHub</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Design, Gestão &amp; Idiomas</h3>
-            <div class="pill-group">
-              <span class="pill">UI Design</span>
-              <span class="pill">Illustrator</span>
-              <span class="pill">Photoshop</span>
-              <span class="pill">CorelDRAW</span>
-              <span class="pill">Trello &amp; Notion</span>
-              <span class="pill pill-accent">Inglês Avançado</span>
-              <span class="pill">Espanhol Básico</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="repo-banner">
-          <div>
-            <h3>Caderno público de estudos em ADS</h3>
-            <p>Confira meus scripts SQL, exercícios comentados em Java e resumos de Engenharia de Requisitos no GitHub.</p>
-          </div>
-          <a class="btn-primary" href="https://github.com/lucanxx/estudos-ads-uninassau" target="_blank" rel="noopener noreferrer">
-            Abrir repositório →
+        <div class="hero-actions">
+          <a class="cta-pill-white" href="https://www.linkedin.com/in/elucenildo-lucasc/" target="_blank" rel="noopener noreferrer">
+            <span>Ver LinkedIn</span>
+            <span class="cta-circle" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="cta-pill-dark" href="https://github.com/lucanxx" target="_blank" rel="noopener noreferrer">
+            Ver GitHub
           </a>
         </div>
       </div>
-    </section>
 
-    <!-- Contato -->
-    <section id="contato" class="section section-alt">
-      <div class="container contact-box">
-        <span class="section-kicker">04 // VAMOS CONVERSAR</span>
-        <h2>Aberto a oportunidades de Estágio em TI</h2>
-        <p>
-          Disponibilidade integral em horário comercial (graduação EAD) para atuação <strong>remota</strong>
-          em todo o Brasil ou <strong>híbrida</strong> em Recife/PE, João Pessoa/PB e Goiana/PE.
-        </p>
-        <div class="hero-actions center">
-          <a class="btn-primary" href="mailto:elucenildolucas@gmail.com">elucenildolucas@gmail.com</a>
-          <a class="btn-secondary" href="https://www.linkedin.com/in/elucenildo-lucasc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="btn-secondary" href="https://github.com/lucanxx" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn-secondary" href="https://www.behance.net/lucascosta135" target="_blank" rel="noopener noreferrer">Behance</a>
+      <!-- Coluna direita: Card editorial minimalista (sem foto de pessoa) + Métricas grandes -->
+      <div class="hero-right">
+        <div class="spotlight-card">
+          <div class="spotlight-visual" aria-hidden="true">
+            <div class="orb-ring"></div>
+            <div class="orb-core"></div>
+            <span class="orb-label">ADS · TI</span>
+          </div>
+          <div class="spotlight-info">
+            <div class="spotlight-top">
+              <span class="spotlight-title">Estágio em TI</span>
+              <a class="mini-circle-white" href="#contato" aria-label="Ir para contato">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <p class="spotlight-desc">
+              Disponível em horário comercial (EAD) para atuação remota no Brasil ou híbrida em Recife/PE e João Pessoa/PB.
+            </p>
+            <div class="spotlight-bar" aria-hidden="true">
+              <span class="bar-fill"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric-item">
+            <div class="metric-value">+4 anos</div>
+            <p class="metric-desc">
+              Atuação prática com manutenção de hardware, servidores, suporte técnico e projetos digitais.
+            </p>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">2028</div>
+            <p class="metric-desc">
+              Graduação em ADS na UNINASSAU (EAD), com inglês avançado e espanhol básico.
+            </p>
+          </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+
+    <!-- Tipografia monumental na base do Hero -->
+    <div class="hero-watermark" aria-hidden="true">ELUCENILDO</div>
+  </section>
+
+  <!-- DECLARAÇÃO EDITORIAL EM DOIS TONS (branco + cinza) -->
+  <section id="sobre" class="editorial-band">
+    <div class="container">
+      <div class="editorial-grid">
+        <div class="editorial-label">Posicionamento</div>
+        <blockquote class="editorial-quote">
+          “Unindo <span>experiência prática em TI</span> e infraestrutura à <span>clareza visual do design</span> — com foco em resolver problemas reais, evoluir tecnicamente e entregar consistência em cada projeto.”
+        </blockquote>
+      </div>
+
+      <div class="education-strip">
+        <div class="edu-card">
+          <div class="edu-meta">
+            <span class="edu-index">01</span>
+            <span class="edu-period">ago/2026 — dez/2028</span>
+          </div>
+          <h3>Graduação em Análise e Desenvolvimento de Sistemas</h3>
+          <p class="edu-inst">UNINASSAU · Modalidade EAD (disponibilidade integral para estágio)</p>
+          <p class="edu-desc">
+            Base em consolidação nas disciplinas de Engenharia de Requisitos, Programação Orientada a Objetos e Estruturas de Dados (Java), Desenvolvimento Web (HTML, CSS, HTTP, MVC), Redes e Banco de Dados (SQL).
+          </p>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-meta">
+            <span class="edu-index">02</span>
+            <span class="edu-period">2022 — 2025 · Concluído</span>
+          </div>
+          <h3>Curso Técnico em Design Gráfico</h3>
+          <p class="edu-inst">ETE Prof. Antônio Carlos Gomes da Costa</p>
+          <p class="edu-desc">
+            Formação técnica em identidade visual, tipografia, composição e design digital, aplicada hoje à construção de interfaces (UI) mais claras, organizadas e funcionais.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA PROFISSIONAL E VOLUNTARIADO (linhas editoriais limpas) -->
+  <section id="experiencia" class="section-block">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Trajetória</span>
+          <h2>Experiência profissional e voluntariado</h2>
+        </div>
+        <p class="section-note">Vivência real em suporte técnico, infraestrutura, manutenção e projetos para clientes nacionais e internacionais.</p>
+      </div>
+
+      <div class="exp-list">
+        <article class="exp-row">
+          <div class="exp-time">jan/2022 — Atual</div>
+          <div class="exp-main">
+            <h3>BBTEC – Tecnologia e Segurança Eletrônica</h3>
+            <p class="exp-role">Fundador / Responsável Técnico · Goiana – PE</p>
+            <p class="exp-text">
+              Administração e manutenção dos servidores utilizados pela empresa, suporte técnico para resolução de falhas e configuração de sistemas de monitoramento e CFTV Intelbras.
+            </p>
+          </div>
+          <div class="exp-area">TI &amp; Infraestrutura</div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-time">2022 — 2025</div>
+          <div class="exp-main">
+            <h3>Daniel Queiroz Info</h3>
+            <p class="exp-role">Técnico de Manutenção · Goiana – PE</p>
+            <p class="exp-text">
+              Manutenção preventiva e corretiva de computadores, videogames e equipamentos eletrônicos, diagnóstico de falhas em hardware, substituição de componentes e instalação de sistemas.
+            </p>
+          </div>
+          <div class="exp-area">Hardware &amp; Suporte</div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-time">2024 — 2026</div>
+          <div class="exp-main">
+            <h3>Athena Marketing Agency</h3>
+            <p class="exp-role">Designer Gráfico · Freelance Remoto</p>
+            <p class="exp-text">
+              Desenvolvimento de materiais gráficos e digitais para projetos nacionais e internacionais, organizando demandas e entregas junto a equipes multidisciplinares.
+            </p>
+          </div>
+          <div class="exp-area">Design Digital</div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-time">2022 — 2023</div>
+          <div class="exp-main">
+            <h3>Virtue Academy &amp; Epic Parties</h3>
+            <p class="exp-role">Designer Gráfico / Social Media · Freelance Remoto</p>
+            <p class="exp-text">
+              Criação de peças publicitárias, campanhas de e-mail marketing e planejamento de conteúdos visuais voltados ao mercado nacional e internacional.
+            </p>
+          </div>
+          <div class="exp-area">Mercado Internacional</div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-time">set/2021 — mai/2022</div>
+          <div class="exp-main">
+            <h3>SouGraf</h3>
+            <p class="exp-role">Designer Gráfico · Goiana – PE</p>
+            <p class="exp-text">
+              Criação de logomarcas, identidades visuais e materiais digitais/impressos (CorelDRAW, Photoshop, Illustrator), atendimento ao cliente e organização diária via Trello.
+            </p>
+          </div>
+          <div class="exp-area">Identidade Visual</div>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-time">out/2020 — dez/2022</div>
+          <div class="exp-main">
+            <h3>Moonton (Comunidade Mobile Legends)</h3>
+            <p class="exp-role">Moderador e Suporte à Comunidade · Voluntário Remoto</p>
+            <p class="exp-text">
+              Atendimento e suporte a usuários nas redes sociais e lives, coleta de feedbacks e produção de relatórios em português e inglês, além de apoio no treinamento de novos moderadores.
+            </p>
+          </div>
+          <div class="exp-area">Voluntariado PT/EN</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETÊNCIAS & PROJETOS -->
+  <section id="habilidades" class="section-block section-surface">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Base Técnica</span>
+          <h2>Competências, ferramentas e idiomas</h2>
+        </div>
+      </div>
+
+      <div class="skills-columns">
+        <div class="skill-col">
+          <span class="col-num">01</span>
+          <h3>TI &amp; Infraestrutura</h3>
+          <ul>
+            <li>Suporte Técnico e Resolução de Problemas</li>
+            <li>Diagnóstico e Manutenção de Hardware</li>
+            <li>Administração de Servidores</li>
+            <li>Redes Locais e Sistemas CFTV (Intelbras)</li>
+            <li>Instalação e Configuração de Sistemas</li>
+          </ul>
+        </div>
+
+        <div class="skill-col">
+          <span class="col-num">02</span>
+          <h3>ADS &amp; Desenvolvimento</h3>
+          <ul>
+            <li>HTML5 e CSS3 (Interfaces Responsivas)</li>
+            <li>Banco de Dados e Consultas SQL</li>
+            <li>Lógica de Programação e Java (Básico)</li>
+            <li>Engenharia de Requisitos e UML</li>
+            <li>Versionamento com Git e GitHub</li>
+          </ul>
+        </div>
+
+        <div class="skill-col">
+          <span class="col-num">03</span>
+          <h3>Design, Gestão &amp; Idiomas</h3>
+          <ul>
+            <li>Adobe Illustrator (Avançado) e Photoshop</li>
+            <li>CorelDRAW, Adobe Animate e UI Design</li>
+            <li>Organização com Trello, Notion e Planilhas</li>
+            <li><strong>Inglês — Avançado</strong> (leitura, escrita e fala)</li>
+            <li>Espanhol — Básico · Português — Nativo</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Projetos e Links de Portfólio -->
+      <div id="projetos" class="projects-wrap">
+        <div class="section-header compact">
+          <div>
+            <span class="section-eyebrow">Portfólio &amp; Repositórios</span>
+            <h2>Onde acompanhar minha evolução</h2>
+          </div>
+        </div>
+
+        <div class="project-cards">
+          <a class="project-card" href="https://github.com/lucanxx/estudos-ads-uninassau" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-cat">GitHub · ADS</span>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>estudos-ads-uninassau</h3>
+            <p>Caderno público com scripts SQL aplicados a suporte técnico, exemplos comentados de POO em Java e resumos de Engenharia de Requisitos.</p>
+          </a>
+
+          <a class="project-card" href="https://www.behance.net/lucascosta135" target="_blank" rel="noopener noreferrer">
+            <div class="project-top">
+              <span class="project-cat">Behance · Design</span>
+              <span class="project-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>Portfólio de Design Gráfico</h3>
+            <p>Seleção de projetos de identidade visual, peças digitais e materiais desenvolvidos para marcas nacionais e internacionais.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / FECHAMENTO -->
+  <section id="contato" class="contact-section">
+    <div class="contact-glow" aria-hidden="true"></div>
+    <div class="container contact-inner">
+      <span class="section-eyebrow">Contato</span>
+      <h2 class="contact-title">
+        Aberto a oportunidades de<br /><span>Estágio em Tecnologia.</span>
+      </h2>
+      <p class="contact-sub">
+        Disponibilidade integral em horário comercial · Goiana – PE · Remoto (Brasil) e Híbrido (Recife/PE e João Pessoa/PB).
+      </p>
+
+      <div class="hero-actions center">
+        <a class="cta-pill-white" href="mailto:elucenildolucas@gmail.com">
+          <span>elucenildolucas@gmail.com</span>
+          <span class="cta-circle" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="cta-pill-dark" href="https://www.linkedin.com/in/elucenildo-lucasc/" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <a class="cta-pill-dark" href="https://github.com/lucanxx" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a class="cta-pill-dark" href="https://www.behance.net/lucascosta135" target="_blank" rel="noopener noreferrer">
+          Behance
+        </a>
+      </div>
+    </div>
+  </section>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 Elucenildo Lucas · Construído em HTML5 &amp; CSS3</span>
-      <span>Goiana – PE, Brasil</span>
+      <span>© 2026 Elucenildo Lucas</span>
+      <span>Análise e Desenvolvimento de Sistemas · Goiana – PE</span>
     </div>
   </footer>
 </body>
